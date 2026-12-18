@@ -11,15 +11,15 @@
 
 ### Ссылка на сайт
 
-<a href ="https://team-project-wallet.netlify.app/">Wallet</a>
+<a href ="https://aleksandr-krivoruchko.github.io/WALLET/">Wallet</a>
 
 ### Документация
 
-<a href ="https://wallet-server-api.herokuapp.com/api-docs/">Wallet-api</a>
+<a href ="https://wallet-api-2rfv.onrender.com/api-docs/">Wallet-api</a>
 
 ### Ссылка на Front-end репозиторий
 
-<a href ="https://github.com/MaksymChuraiev/team-project-wallet">GitHub</a>
+<a href ="https://github.com/aleksandr-krivoruchko/WALLET">GitHub</a>
 
 ### Команди:
 
