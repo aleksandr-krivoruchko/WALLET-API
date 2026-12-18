@@ -1,0 +1,17 @@
+# Render Blueprint: New > Blueprint > pick this repo.
+# DB_HOST (MongoDB Atlas connection string) is entered in the Render dashboard.
+services:
+  - type: web
+    name: wallet-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/categories
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DB_HOST
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
